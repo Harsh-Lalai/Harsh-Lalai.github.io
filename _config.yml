@@ -5,7 +5,7 @@ baseurl: ""
 
 author:
   name: Harsh Nishant Lalai
-  email: hlalai1@jh.edu
+  email: hlalai1@jhu.edu
 
 markdown: kramdown
 permalink: pretty
