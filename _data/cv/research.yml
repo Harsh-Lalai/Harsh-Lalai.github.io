@@ -6,7 +6,6 @@
   mentors:
     - { name: Sashank Varma, url: "https://www.cc.gatech.edu/people/sashank-varma" }
     - { name: Raj Sanjay Shah, url: "https://raj-sanjay-shah.github.io/" }
-  title: "LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments"
   description: Investigating whether LLM reasoning-effort signals (thinking tokens) correspond to human cognitive effort on scientific misconceptions.
   status: Submitted to ACL Rolling Review (May 2026).
 
@@ -20,8 +19,6 @@
   mentors:
     - { name: Hanspeter Pfister, url: "https://seas.harvard.edu/person/hanspeter-pfister" }
     - { name: Grace Guo, url: "https://gracegsy.github.io/" }
-  title: "When Visuals Aren't the Problem: Evaluating Vision-Language Models on Misleading Data Visualizations"
-  paper_url: "/papers/visuals/"
   description: Studying VLM robustness to misleading chart and caption pairs and the ability to detect fine-grained reasoning and visualization errors.
   status: Submitted to ACL Rolling Review (March 2026).
 
@@ -32,8 +29,6 @@
   mentors:
     - { name: Ali Emami, url: "https://ali-emami.com/" }
     - { name: Yi-Chia Wang, url: "https://www.cs.cmu.edu/~yichiaw/" }
-  title: "The World According to LLMs: How Geographic Origin Influences LLMs' Entity Deduction Capabilities"
-  paper_url: "/papers/worldllms/"
   description: Evaluating implicit geographic bias in LLMs through a multi-turn entity deduction game. Used notable people and culturally significant objects from diverse regions as entities, and investigated the effect of pre-training frequency and popularity on deduction.
   status: Presented at COLM 2025.
 
@@ -46,7 +41,5 @@
   group_url: "https://pike.psu.edu/"
   mentors:
     - { name: Dongwon Lee, url: "https://pike.psu.edu/dongwon/" }
-  title: "From Intentions to Techniques: A Comprehensive Taxonomy and Challenges in Text Watermarking for Large Language Models"
-  paper_url: "/papers/intentions/"
   description: Analyzed text-watermarking research by intentions, evaluation datasets, and addition / removal methods to construct a unified taxonomy, and highlighted gaps and open challenges in protecting text authorship.
   status: Presented at NAACL 2025 Findings.

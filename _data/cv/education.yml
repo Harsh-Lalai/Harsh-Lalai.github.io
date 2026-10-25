@@ -12,5 +12,3 @@
   degree: Bachelor of Engineering in Computer Science
   degree2: Master of Science in Economics
   detail: "GPA: <span class=\"cv-advisor\">9.46 / 10</span>"
-  notes:
-    - "Undergraduate Thesis at <span class=\"cv-advisor\"><a href=\"https://www.gatech.edu/\">Georgia Institute of Technology</a></span>: <span class=\"cv-advisor\">LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments</span>"
