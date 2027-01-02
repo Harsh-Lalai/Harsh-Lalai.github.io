@@ -371,7 +371,11 @@ footer {
   margin: 1rem 0 1.5rem 0;
   justify-items: center;
 }
-.paper-authors-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.paper-authors-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 38rem;
+  margin-inline: auto;
+}
 .author {
   text-align: center;
   font-size: 1rem;
