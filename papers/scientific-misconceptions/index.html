@@ -31,7 +31,6 @@ permalink: /papers/scientific-misconceptions/
 <div class="paper-body">
   <h2>Materials</h2>
   <div class="paper-materials">
-    <a href="https://arxiv.org/abs/2612.46075"><i class="fas fa-scroll fa-fw"></i> arXiv</a>
     {% for link in paper.links %}
       {% unless link.label == 'Project' %}{% include cv-pub-link.html link=link %}{% endunless %}
     {% endfor %}
