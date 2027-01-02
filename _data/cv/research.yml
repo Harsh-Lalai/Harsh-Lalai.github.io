@@ -8,7 +8,6 @@
   title: "LLMs’ Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments"
   paper_url: /papers/scientific-misconceptions/
   description: Investigating whether LLM reasoning-effort signals (thinking tokens) correspond to human cognitive effort on scientific misconceptions.
-  status: Submitted to ACL Rolling Review (May 2026).
 
 - dates: June 2025 - March 2026
   place: Harvard University
@@ -20,7 +19,6 @@
     - { name: Hanspeter Pfister, url: "https://seas.harvard.edu/person/hanspeter-pfister" }
     - { name: Grace Guo, url: "https://gracegsy.github.io/" }
   description: Studying VLM robustness to misleading chart and caption pairs and the ability to detect fine-grained reasoning and visualization errors.
-  status: Submitted to ACL Rolling Review (March 2026).
 
 - dates: May 2024 - March 2025
   place: "<a href=\"https://www.emory.edu/\">Emory University</a> / <a href=\"https://brocku.ca/\">Brock University</a>"

@@ -116,7 +116,7 @@ permalink: /cv/
   <div class="cv-left-date">{{ entry.year }}</div>
   <div><b>{% if entry.url %}<a href="{{ entry.url | relative_url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</b></div>
   <div class="cv-authors">{{ entry.authors_html }}</div>
-  <div class="cv-venue"><i>{{ entry.venue }}</i>{% if entry.status %} . {{ entry.status }}{% endif %}</div>
+  <div class="cv-venue"><i>{{ entry.venue }}</i>{% if entry.status %} · {{ entry.status }}{% endif %}</div>
   {% if entry.links or entry.equal_contribution %}
     <div class="cv-pub-links">
       {% for link in entry.links %}{% include cv-pub-link.html link=link %}{% endfor %}

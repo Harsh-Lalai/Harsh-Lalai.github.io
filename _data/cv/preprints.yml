@@ -3,8 +3,9 @@
   title: "LLMs’ Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments"
   url: "/papers/scientific-misconceptions/"
   venue: arXiv preprint
+  status: Under review at COLING 2027
   links:
-    - { label: PDF, url: "https://arxiv.org/pdf/2612.46075" }
+    - { label: PDF, url: "https://arxiv.org/abs/2612.46075" }
     - { label: Code, url: "https://github.com/Harsh-Lalai/scientific-misconception-judgments-human-model-effort-correspondence" }
     - { label: Dataset, url: "https://github.com/Harsh-Lalai/scientific-misconception-judgments-human-model-effort-correspondence" }
     - { label: Project, url: "/papers/scientific-misconceptions/" }
@@ -15,7 +16,7 @@
   title: "When Visuals Aren't the Problem: Evaluating Vision-Language Models on Misleading Data Visualizations"
   url: "/papers/visuals/"
   venue: arXiv preprint
-  status: Under review at ACL Rolling Review (March 2026)
+  status: Under review at NAACL 2027 Industry Track
   links:
     - { label: PDF, url: "https://arxiv.org/abs/2603.22368" }
     - { label: Code, url: "https://github.com/Harsh-Lalai/Evaluating-Vision-Language-Models-on-Misleading-Data-Visualizations" }

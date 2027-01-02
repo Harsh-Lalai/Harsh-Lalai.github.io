@@ -5,6 +5,8 @@ description: "When Visuals Aren't the Problem: Evaluating Vision-Language Models
 permalink: /papers/visuals/
 ---
 
+{% assign paper = site.data.cv.preprints | where: 'url', page.permalink | first %}
+
 <div class="paper-header l-screen">
   <div class="paper-header-content">
     <h1>When Visuals Aren't the Problem: Evaluating Vision-Language Models on Misleading Data Visualizations</h1>
@@ -31,7 +33,7 @@ permalink: /papers/visuals/
       </div>
     </div>
     <div class="paper-equal">*Authors contributed equally</div>
-    <div class="paper-venue">arXiv preprint, 2026</div>
+    <div class="paper-venue">{{ paper.venue }}, {{ paper.year }} · {{ paper.status }}</div>
   </div>
 </div>
 
