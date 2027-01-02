@@ -371,6 +371,7 @@ footer {
   margin: 1rem 0 1.5rem 0;
   justify-items: center;
 }
+.paper-authors-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .author {
   text-align: center;
   font-size: 1rem;
@@ -477,6 +478,9 @@ footer {
   .paper-authors { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
   .author { display: flex; align-items: center; text-align: left; gap: 0.75rem; }
   .author-image { width: 53px; height: 53px; margin: 0; }
+  .paper-authors-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .paper-authors-three .author { display: block; text-align: center; }
+  .paper-authors-three .author-image { margin: 0 auto 0.5rem; }
   .paper-materials { grid-template-columns: repeat(2, 1fr); }
 }
 
