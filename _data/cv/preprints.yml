@@ -1,3 +1,13 @@
+- year: 2026
+  authors_html: '<a href="https://harsh-lalai.github.io/"><strong>Harsh Nishant Lalai</strong></a>, <a href="https://raj-sanjay-shah.github.io/">Raj Sanjay Shah</a>, <a href="https://www.cc.gatech.edu/people/sashank-varma">Sashank Varma</a>'
+  title: "LLMs’ Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments"
+  url: "/papers/scientific-misconceptions/"
+  venue: arXiv preprint
+  links:
+    - { label: PDF, url: "https://arxiv.org/pdf/2612.46075" }
+    - { label: Code, url: "https://github.com/Harsh-Lalai/scientific-misconception-judgments-human-model-effort-correspondence" }
+    - { label: Dataset, url: "https://github.com/Harsh-Lalai/scientific-misconception-judgments-human-model-effort-correspondence" }
+    - { label: Project, url: "/papers/scientific-misconceptions/" }
 
 - year: 2026
   authors_html: "<a href=\"https://harshlalai.github.io/\"><strong>Harsh Nishant Lalai</strong></a>*, <a href=\"https://raj-sanjay-shah.github.io/\">Raj Sanjay Shah</a>*, <a href=\"https://seas.harvard.edu/person/hanspeter-pfister\">Hanspeter Pfister</a>, <a href=\"https://www.cc.gatech.edu/people/sashank-varma\">Sashank Varma</a>, <a href=\"https://gracegsy.github.io/\">Grace Guo</a>"

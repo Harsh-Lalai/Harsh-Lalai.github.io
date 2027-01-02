@@ -270,6 +270,7 @@ nav > a:hover {
 .cover-image { width:100%; padding:0.5rem; height:200px; overflow:hidden; }
 .cover-image a { display:block; width:100%; height:100%; }
 .cover-image img { width:100%; height:100%; object-fit:cover; object-position:top; border-radius:0.5rem; transition: opacity 0.2s ease, transform 0.2s ease; }
+.cover-image-diagram img { object-fit: contain; object-position: center; background: #fff; }
 .cover-image a:hover img { opacity: 0.9; }
 .paper-placeholder { width:100%; height:160px; border-radius:1rem; }
 .paper-bg-1 { background: linear-gradient(135deg,#dbeeff 0%,#b3d4f0 100%); }

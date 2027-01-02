@@ -1,8 +1,8 @@
 - level: Proficient
-  items: ["Python", "C", "C++", "PyTorch", "TensorFlow", "Scikit-learn", "Pandas"]
+  items: [Python, C, C++, PyTorch, Hugging Face Transformers, TensorFlow, Scikit-learn, NumPy, Pandas]
 
 - level: Comfortable
-  items: ["Java", "LaTeX", "Git", "NLTK"]
+  items: [Java, SQL, Bash, Linux, Git, LaTeX, Matplotlib, Seaborn, Hugging Face Datasets, Accelerate, Slurm, Docker, Weights & Biases]
 
 - level: Familiar
-  items: ["R", "MySQL", "HTML", "CUDA"]
+  items: [R, MySQL, CUDA, vLLM, SGLang, DeepSpeed, PEFT, TRL, FlashAttention, FAISS, Ray, Polars, TorchCodec, Inspect AI, DSPy]

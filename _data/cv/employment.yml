@@ -1,14 +1,12 @@
 - dates: Jan 2026 - June 2026
   place: SingleStore
   place_url: "https://www.singlestore.com/"
-  location: Hyderabad, India
   role: Software Engineering Intern, AI Team
   description: Building LLM-based semantic retrieval benchmarks on specialized NoSQL databases.
 
 - dates: May 2023 - Jul 2023
   place: Jio Brain (formerly Jio Platforms)
   place_url: "https://www.jio.com/"
-  location: Mumbai, India
   role: Software Engineering Intern
   group: Automated Transcription Team
   description: Developed preprocessing utilities and evaluation scripts for JioBrain's Speech-to-Text module, automating dataset ingestion and inference-quality testing across multilingual pilot datasets for Hindi, Gujarati, Marwari, Marathi, and Tamil.

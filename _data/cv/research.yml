@@ -1,18 +1,18 @@
 - dates: July 2025 - May 2026
   place: Georgia Institute of Technology
   place_url: "https://www.gatech.edu/"
-  location: Atlanta, GA
   role: Undergraduate Thesis Researcher
   mentors:
     - { name: Sashank Varma, url: "https://www.cc.gatech.edu/people/sashank-varma" }
     - { name: Raj Sanjay Shah, url: "https://raj-sanjay-shah.github.io/" }
+  title: "LLMs’ Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments"
+  paper_url: /papers/scientific-misconceptions/
   description: Investigating whether LLM reasoning-effort signals (thinking tokens) correspond to human cognitive effort on scientific misconceptions.
   status: Submitted to ACL Rolling Review (May 2026).
 
 - dates: June 2025 - March 2026
   place: Harvard University
   place_url: "https://www.harvard.edu/"
-  location: Cambridge, MA
   role: Research Collaborator
   group: Visual Computing Group
   group_url: "https://vcg.seas.harvard.edu/"
@@ -24,7 +24,6 @@
 
 - dates: May 2024 - March 2025
   place: "<a href=\"https://www.emory.edu/\">Emory University</a> / <a href=\"https://brocku.ca/\">Brock University</a>"
-  location: Atlanta, GA
   role: Visiting Scholar
   mentors:
     - { name: Ali Emami, url: "https://ali-emami.com/" }
@@ -35,7 +34,6 @@
 - dates: Dec 2023 - May 2024
   place: Pennsylvania State University
   place_url: "https://www.psu.edu/"
-  location: University Park, PA
   role: Research Intern
   group: PIKE Group
   group_url: "https://pike.psu.edu/"

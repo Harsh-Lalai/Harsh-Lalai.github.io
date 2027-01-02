@@ -78,7 +78,23 @@ description: Harsh Nishant Lalai — PhD Student at Johns Hopkins University. Re
     Featured <a href="{{ '/cv/#publications' | relative_url }}">Research Publications</a>
   </h2>
 
-  <div class="cover-wrapper cover-wrapper-3-col l-page">
+  <div class="cover-wrapper cover-wrapper-2-col l-page">
+
+    {% assign misconception_paper = site.data.cv.preprints | where: 'url', '/papers/scientific-misconceptions/' | first %}
+    <div class="cover">
+      <div class="cover-image cover-image-diagram">
+        <a href="{{ misconception_paper.url | relative_url }}"><img src="{{ '/images/paper-scientific-misconceptions.png' | relative_url }}" alt="Diagram comparing human response times with LLM thinking-token counts"></a>
+      </div>
+      <div class="cover-inner">
+        <div class="cover-top">
+          <div class="cover-title"><a href="{{ misconception_paper.url | relative_url }}">{{ misconception_paper.title }}</a></div>
+          <div class="cover-venue-year">arXiv {{ misconception_paper.year }}</div>
+        </div>
+        <div class="pub-misc">
+          {% for link in misconception_paper.links %}{% include cv-pub-link.html link=link %}{% endfor %}
+        </div>
+      </div>
+    </div>
 
     <div class="cover">
       <div class="cover-image">
